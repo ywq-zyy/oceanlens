@@ -1,0 +1,424 @@
+{
+  "initial": {
+    "store": {
+      "soundEnabled": true,
+      "hapticEnabled": true
+    },
+    "checked": [
+      true,
+      true
+    ],
+    "labels": [
+      "🔊 交互轻音效",
+      "📳 触感微震动"
+    ],
+    "storage": [
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-checked-at",
+        "{\"type\":\"number\",\"data\":1797682693446}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:id",
+        "17976826934421164146-gnl00148-asq2"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:migration:done",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:sct",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "privacy_agreed_v1",
+        "1"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-status",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:start",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:tvc",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastActive",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastScene",
+        "1001"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:entryRoute",
+        "pages/profile/profile"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:bgTs",
+        "{\"type\":\"number\",\"data\":0}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:seq",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:lvts",
+        "{\"type\":\"number\",\"data\":1797682694}"
+      ],
+      [
+        "__DC_STAT_UUID",
+        "17976826934421164146"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:fvts",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ]
+    ],
+    "errorsInDom": 0
+  },
+  "afterSoundOff": {
+    "store": {
+      "soundEnabled": false,
+      "hapticEnabled": true
+    },
+    "checked": [
+      false,
+      true
+    ],
+    "labels": [
+      "🔊 交互轻音效",
+      "📳 触感微震动"
+    ],
+    "storage": [
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-checked-at",
+        "{\"type\":\"number\",\"data\":1797682693446}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:id",
+        "17976826934421164146-gnl00148-asq2"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:migration:done",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:sct",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "privacy_agreed_v1",
+        "1"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-status",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:start",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:tvc",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastActive",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastScene",
+        "1001"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:entryRoute",
+        "pages/profile/profile"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:bgTs",
+        "{\"type\":\"number\",\"data\":0}"
+      ],
+      [
+        "ui_settings_v1",
+        "{\"type\":\"object\",\"data\":{\"fontSize\":\"md\",\"fontStyle\":\"editorial\",\"themeTexture\":\"caustics\",\"soundEnabled\":false,\"hapticEnabled\":true}}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:seq",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:lvts",
+        "{\"type\":\"number\",\"data\":1797682694}"
+      ],
+      [
+        "__DC_STAT_UUID",
+        "17976826934421164146"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:fvts",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ]
+    ],
+    "errorsInDom": 0
+  },
+  "afterBothOff": {
+    "store": {
+      "soundEnabled": false,
+      "hapticEnabled": false
+    },
+    "checked": [
+      false,
+      false
+    ],
+    "labels": [
+      "🔊 交互轻音效",
+      "📳 触感微震动"
+    ],
+    "storage": [
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-checked-at",
+        "{\"type\":\"number\",\"data\":1797682693446}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:id",
+        "17976826934421164146-gnl00148-asq2"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:migration:done",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:sct",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "privacy_agreed_v1",
+        "1"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-status",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:start",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:tvc",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastActive",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastScene",
+        "1001"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:entryRoute",
+        "pages/profile/profile"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:bgTs",
+        "{\"type\":\"number\",\"data\":0}"
+      ],
+      [
+        "ui_settings_v1",
+        "{\"type\":\"object\",\"data\":{\"fontSize\":\"md\",\"fontStyle\":\"editorial\",\"themeTexture\":\"caustics\",\"soundEnabled\":false,\"hapticEnabled\":false}}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:seq",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:lvts",
+        "{\"type\":\"number\",\"data\":1797682694}"
+      ],
+      [
+        "__DC_STAT_UUID",
+        "17976826934421164146"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:fvts",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ]
+    ],
+    "errorsInDom": 0
+  },
+  "afterReload": {
+    "store": {
+      "soundEnabled": false,
+      "hapticEnabled": false
+    },
+    "checked": [
+      false,
+      false
+    ],
+    "labels": [
+      "🔊 交互轻音效",
+      "📳 触感微震动"
+    ],
+    "storage": [
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-checked-at",
+        "{\"type\":\"number\",\"data\":1797682693446}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:id",
+        "17976826934421164146-xe67yapq-yj0l"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:migration:done",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:sct",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "privacy_agreed_v1",
+        "1"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-status",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:start",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:tvc",
+        "{\"type\":\"number\",\"data\":2}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastActive",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastScene",
+        "1001"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:entryRoute",
+        "pages/profile/profile"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:bgTs",
+        "{\"type\":\"number\",\"data\":0}"
+      ],
+      [
+        "ui_settings_v1",
+        "{\"type\":\"object\",\"data\":{\"fontSize\":\"md\",\"fontStyle\":\"editorial\",\"themeTexture\":\"caustics\",\"soundEnabled\":false,\"hapticEnabled\":false}}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:seq",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:lvts",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "__DC_STAT_UUID",
+        "17976826934421164146"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:fvts",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ]
+    ],
+    "errorsInDom": 0
+  },
+  "restored": {
+    "store": {
+      "soundEnabled": true,
+      "hapticEnabled": true
+    },
+    "checked": [
+      true,
+      true
+    ],
+    "labels": [
+      "🔊 交互轻音效",
+      "📳 触感微震动"
+    ],
+    "storage": [
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-checked-at",
+        "{\"type\":\"number\",\"data\":1797682693446}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:id",
+        "17976826934421164146-xe67yapq-yj0l"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:migration:done",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:sct",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "privacy_agreed_v1",
+        "1"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:report:control-status",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:start",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:tvc",
+        "{\"type\":\"number\",\"data\":2}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastActive",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:lastScene",
+        "1001"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:entryRoute",
+        "pages/profile/profile"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:bgTs",
+        "{\"type\":\"number\",\"data\":0}"
+      ],
+      [
+        "ui_settings_v1",
+        "{\"type\":\"object\",\"data\":{\"fontSize\":\"md\",\"fontStyle\":\"editorial\",\"themeTexture\":\"caustics\",\"soundEnabled\":true,\"hapticEnabled\":true}}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:session:seq",
+        "{\"type\":\"number\",\"data\":1}"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:lvts",
+        "{\"type\":\"number\",\"data\":1797682695}"
+      ],
+      [
+        "__DC_STAT_UUID",
+        "17976826934421164146"
+      ],
+      [
+        "UNI_STAT_DATA:__UNI__3EED047:visit:fvts",
+        "{\"type\":\"number\",\"data\":1797682693}"
+      ]
+    ],
+    "errorsInDom": 0
+  },
+  "pageErrors": []
+}

@@ -1,0 +1,97 @@
+{
+  "beforeValidation": {
+    "label": "beforeValidation",
+    "audio": {
+      "contexts": 0,
+      "oscillators": 0
+    },
+    "vibrate": 0
+  },
+  "validationErrors": {
+    "errorTexts": [
+      "请输入账号",
+      "请输入密码"
+    ],
+    "errorShakeCount": 3,
+    "animationNames": [
+      "ocean-shake",
+      "ocean-shake",
+      "ocean-shake"
+    ],
+    "hasFieldErrors": true
+  },
+  "afterValidation": {
+    "label": "afterValidation",
+    "audio": {
+      "contexts": 1,
+      "oscillators": 2
+    },
+    "vibrate": 1
+  },
+  "afterLogin": {
+    "url": "http://127.0.0.1:3000/pages/profile/profile",
+    "audio": {
+      "contexts": 1,
+      "oscillators": 2
+    },
+    "vibrate": 1
+  },
+  "speciesBefore": {
+    "login": true,
+    "favorited": true,
+    "audio": {
+      "contexts": 0,
+      "oscillators": 0
+    },
+    "vibrate": 0
+  },
+  "speciesBeforeAdd": {
+    "favorited": false,
+    "audio": {
+      "contexts": 0,
+      "oscillators": 0
+    },
+    "vibrate": 0
+  },
+  "speciesAfter": {
+    "favorited": true,
+    "favPopSeen": true,
+    "favPopClassRemaining": false,
+    "audio": {
+      "contexts": 1,
+      "oscillators": 2
+    },
+    "vibrate": 1,
+    "toastText": []
+  },
+  "beforeCheckin": {
+    "audio": {
+      "contexts": 0,
+      "oscillators": 0
+    },
+    "vibrate": 0
+  },
+  "afterCheckinSuccess": {
+    "audio": {
+      "contexts": 1,
+      "oscillators": 2
+    },
+    "vibrate": 1,
+    "receiptTitle": "模拟坐标打卡校验通过",
+    "errorShake": 0
+  },
+  "afterCheckinError": {
+    "audio": {
+      "contexts": 1,
+      "oscillators": 4
+    },
+    "vibrate": 2,
+    "receiptTitle": "打卡未通过服务端地理围栏校验",
+    "errorShakeCount": 1,
+    "animationName": "ocean-shake"
+  },
+  "pageErrors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  ]
+}

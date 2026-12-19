@@ -1,0 +1,61 @@
+{
+  "outer": {
+    "scrollWidth": 365,
+    "clientWidth": 365
+  },
+  "candidates": [
+    {
+      "tag": "DIV",
+      "cls": "uni-scroll-view uni-scroll-view-scrollbar-hidden",
+      "scrollWidth": 521,
+      "clientWidth": 365,
+      "overflowX": "auto"
+    },
+    {
+      "tag": "DIV",
+      "cls": "uni-scroll-view-content",
+      "scrollWidth": 521,
+      "clientWidth": 365,
+      "overflowX": "visible"
+    },
+    {
+      "tag": "UNI-VIEW",
+      "cls": "channel-track",
+      "scrollWidth": 521,
+      "clientWidth": 365,
+      "overflowX": "visible"
+    }
+  ],
+  "afterScroll": {
+    "scrollLeft": 156,
+    "scrollWidth": 521,
+    "clientWidth": 365
+  },
+  "chipRects": [
+    {
+      "text": "🔥综合推荐",
+      "left": -143.5,
+      "right": -36.8
+    },
+    {
+      "text": "🎬生态影像",
+      "left": -33.7,
+      "right": 66.8
+    },
+    {
+      "text": "🌊群系奇观",
+      "left": 69.9,
+      "right": 170.4
+    },
+    {
+      "text": "📖科普专栏",
+      "left": 173.5,
+      "right": 274
+    },
+    {
+      "text": "🐬闽海生灵",
+      "left": 277.1,
+      "right": 377.5
+    }
+  ]
+}

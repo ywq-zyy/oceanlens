@@ -1,0 +1,808 @@
+[
+  {
+    "name": "home",
+    "route": "/pages/index/index",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pages/index/index",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "caustic c1",
+          "right": 156,
+          "left": -62,
+          "width": 218
+        },
+        {
+          "tag": "uni-view",
+          "cls": "caustic c2",
+          "right": 473,
+          "left": 213,
+          "width": 260
+        },
+        {
+          "tag": "uni-view",
+          "cls": "sea-ripple",
+          "right": 433,
+          "left": -43,
+          "width": 476
+        },
+        {
+          "tag": "uni-view",
+          "cls": "channel-chip",
+          "right": 430,
+          "left": 329,
+          "width": 100
+        },
+        {
+          "tag": "uni-text",
+          "cls": "channel-name",
+          "right": 419,
+          "left": 361,
+          "width": 57
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 419,
+          "left": 361,
+          "width": 57
+        },
+        {
+          "tag": "uni-view",
+          "cls": "channel-chip",
+          "right": 534,
+          "left": 433,
+          "width": 100
+        },
+        {
+          "tag": "uni-text",
+          "cls": "channel-emoji",
+          "right": 462,
+          "left": 445,
+          "width": 17
+        }
+      ],
+      "text": "搜 300+ 海洋与潮间带生灵、俗称、群系… 📷 识物 🎨 换肤 🔥 综合推荐 🎬 生态影像 🌊 群系奇观 📖 科普专栏 🐬 闽海生灵 📍 泉州洛阳桥红树林 降级提示 点击进入场景定位页查看海况、潮汐与周边实景 场景海况 › 探索 300 种海洋生物图鉴 12 个类群 · 潮间带至深海全覆盖 AI 多通道智能识物 海鱼鲸豚 · 藤壶蟹贝 · 滨海飞羽一键辨识 福建沿海特色物种专题 57 种闽海本土代表生物图鉴 📍 此刻"
+    }
+  },
+  {
+    "name": "biome",
+    "route": "/pages/biome/biome",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pages/biome/biome",
+      "title": "生态群系",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "hero-glow glow-1",
+          "right": 452,
+          "left": 265,
+          "width": 187
+        },
+        {
+          "tag": "uni-view",
+          "cls": "hero-glow glow-2",
+          "right": 104,
+          "left": -52,
+          "width": 156
+        }
+      ],
+      "text": "生态群系 BIOME ATLAS · 五大生态群系 群系全景馆 从 0 米潮间带滩涂、滨海红树林湿地、20 米阳光珊瑚礁，一直到 2000 米以下的远洋深海 —— 再加上一条属于闽海的特色岸线。 5 大群系 357 种收录物种 5 段生态影像 01 赶海必看 🐠 78 种 🎬 实拍纪录片 · 00:52 潮间带与滩涂群系 每天两次涨落潮的海岸生命实验室 ▶ 🌊 水深范围 ☀️ 光照条件 🪨 底质环境 🔥 生存挑战 简化食物链 "
+    }
+  },
+  {
+    "name": "discover",
+    "route": "/pages/discover/discover",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pages/discover/discover",
+      "title": "AI 识物与探索",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "docu-track",
+          "right": 1058,
+          "left": 28,
+          "width": 1030
+        },
+        {
+          "tag": "uni-view",
+          "cls": "docu-card",
+          "right": 434,
+          "left": 236,
+          "width": 198
+        },
+        {
+          "tag": "uni-view",
+          "cls": "docu-cover-wrap",
+          "right": 435,
+          "left": 237,
+          "width": 198
+        },
+        {
+          "tag": "uni-image",
+          "cls": "docu-cover",
+          "right": 435,
+          "left": 237,
+          "width": 198
+        },
+        {
+          "tag": "div",
+          "cls": "",
+          "right": 435,
+          "left": 237,
+          "width": 198
+        },
+        {
+          "tag": "img",
+          "cls": "",
+          "right": 435,
+          "left": 237,
+          "width": 198
+        },
+        {
+          "tag": "uni-view",
+          "cls": "docu-mask",
+          "right": 435,
+          "left": 237,
+          "width": 198
+        },
+        {
+          "tag": "uni-text",
+          "cls": "docu-duration",
+          "right": 428,
+          "left": 379,
+          "width": 50
+        }
+      ],
+      "text": "AI 识物与探索 🔒 内测算力保护已开启 · 登录后解锁「AI 拍照识物」与「实时流式问答」 去登录 › AI 仿生双通道感知引擎已就绪 智能识别 · 探索蓝色疆域 融合高精度多通道图像识别与海洋生态知识库大模型 📸 拍照 / 选图识物 秒级锁定科属分类与图鉴 › 💬 AI 生态助手 深度对话与科普互动问答 › 🐟 海鱼与鲸豚 🦀 潮间带节肢 🪸 珊瑚刺胞类 🪶 滨海湿地鸟 📍 福建海岸生态观察与 GPS 打卡 实地地理"
+    }
+  },
+  {
+    "name": "list",
+    "route": "/pages/list/list",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pages/list/list",
+      "title": "物种百科",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "zone-chip",
+          "right": 417,
+          "left": 310,
+          "width": 107
+        },
+        {
+          "tag": "uni-text",
+          "cls": "",
+          "right": 403,
+          "left": 342,
+          "width": 61
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 403,
+          "left": 342,
+          "width": 61
+        },
+        {
+          "tag": "uni-view",
+          "cls": "zone-chip",
+          "right": 519,
+          "left": 424,
+          "width": 95
+        },
+        {
+          "tag": "uni-text",
+          "cls": "zone-chip-emoji",
+          "right": 453,
+          "left": 437,
+          "width": 16
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 453,
+          "left": 437,
+          "width": 16
+        },
+        {
+          "tag": "uni-text",
+          "cls": "",
+          "right": 505,
+          "left": 456,
+          "width": 49
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 505,
+          "left": 456,
+          "width": 49
+        }
+      ],
+      "text": "物种百科 搜索物种名称 / 学名，如：海豚 AI问答 全部生境 🏖️ 潮间带赶海 🪶 滨海飞羽 🪸 珊瑚礁浅海 🌊 远洋深海 全部 🔥 福建沿海 鲸豚鳍足与海兽鲨鳐硬骨鱼海龟与海蛇海鸟头足类贝螺甲壳类水母珊瑚棘皮动物其他 全部等级CR 极危EN 濒危VU 易危NT 近危LC 无危 全部物种，共 300 种 宽吻海豚 Tursiops truncatus 鲸豚 远洋与深海 LC · 无危 宽吻海豚是分布于温带和热带海洋的灰色海豚"
+    }
+  },
+  {
+    "name": "profile",
+    "route": "/pages/profile/profile",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pages/profile/profile",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "个人中心 👤 未登录 登录后可跨端同步物种收藏与识别足迹 登 录 注 册 0 识别记录 0 收藏物种 — 使用天数 🕒 我的识别记录 › ⭐ 我的收藏 🔒 📍 我的海岸打卡足迹 › 💬 AI 问答 › 🔐 账号信息 🔒 🧹 清除缓存 › 📮 意见反馈 › 📜 隐私政策 › ℹ️ 关于我们 › 🖋️ 排印字体风格 🖋️ 博物雅韵 🖋️ 博物雅韵 📜 典籍书卷 ✨ 现代清透 观海识物 · 潮间带至深海博物志 Tu"
+    }
+  },
+  {
+    "name": "species-detail",
+    "route": "/pkg-species/detail/detail?id=1",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-species/detail/detail?id=1",
+      "title": "物种详细",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "nameplate-glow",
+          "right": 419,
+          "left": 253,
+          "width": 166
+        }
+      ],
+      "text": "‹ 宽吻海豚 00:01 00:05 🎬 生态实拍 (00:05) 🖼️ 高清图集 (4) 🔇 开启原声 🎬 实拍影像：OceanLens 科普媒体库（过渡参考） · 内部合成参考 宽吻海豚 樽鼻海豚 尖吻海豚 大海豚 Tursiops truncatus common bottlenose dolphin 远洋与深海 大洋巡游巨兽、中深层鱼类与深海奇观 LC · 无危 语音讲解 离开本页会自动停止播报 收藏 问问 AI 分享 "
+    }
+  },
+  {
+    "name": "article",
+    "route": "/pkg-species/article/article?id=1",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-species/article/article?id=1",
+      "title": "海洋科普专栏",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "海洋科普专栏 潮间带观察 · 阅读约 4 分钟 潮间带赶海观察指南：礁石上的藤壶、寄居蟹与牡蛎 退潮后的两小时，是一整片微缩的海洋森林 观海识物编辑部 “ 潮间带是陆地与海洋每天握手两次的地带。认识藤壶、寄居蟹与牡蛎的生存策略，也就读懂了海岸生命最顽强的一页。 听全文 语音由设备合成，离线也能听 01 什么是潮间带 潮间带是高潮线与低潮线之间的区域，一天里会被海水淹没、又被阳光晒干两次。 这里的生物必须同时忍受干旱、盐度剧变、波浪拍打和"
+    }
+  },
+  {
+    "name": "species-biome",
+    "route": "/pkg-species/biome/biome?key=intertidal",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-species/biome/biome?key=intertidal",
+      "title": "生物群系专题馆",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 赶海必看 潮间带与滩涂群系 每天两次涨落潮的海岸生命实验室 🐠 78 种收录 🌊 0m（随潮汐升降） 群系语音导览 ▶ 播放群系实拍纪录片 (00:52) 群系概述 潮间带是高潮线与低潮线之间每天被海水淹没、又被阳光晒干的狭长地带。这里同时承受海浪冲击、烈日暴晒、盐度骤变与天敌捕食，能定居下来的生物都有一套硬核的生存策略：藤壶用强力胶把自己永久固定在礁石上，寄居蟹背着螺壳四处换房，牡蛎层层堆叠筑成牡蛎礁。退潮后的两小时，是观察这"
+    }
+  },
+  {
+    "name": "identify",
+    "route": "/pkg-identify/identify/identify",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-identify/identify/identify",
+      "title": "拍照识别",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "拍照识别 拍照识别海洋生物 支持识别海鱼鲸豚、潮间带生物（藤壶 / 寄居蟹 / 蟹贝）、珊瑚海葵、滨海飞鸟与红树海藻 历史 📍 泉州洛阳桥红树林 点击可切换定位点与海况 地理校准:开 切位置 › 🔒 内测算力保护 登录后开启 AI 双引擎识物 支持百度动植物快认 + 阿里百炼多模态视觉精认，内测期间请先登录账号或凭邀请码注册。 📸 毫秒级图库特征比对 🧬 300 种图鉴实时匹配 🛡️ 毒刺安全预警同步提示 ⚡ 立即登录（支持演"
+    }
+  },
+  {
+    "name": "chat",
+    "route": "/pkg-chat/chat/chat",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-chat/chat/chat",
+      "title": "AI问答",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 416,
+          "left": 240,
+          "width": 175
+        }
+      ],
+      "text": "‹ AI 问答 TCP 长连接在线 · 实时流式 · 云端托管 · deepseek-v4.1-flash ＋ ⚙ 📍 泉州洛阳桥红树林（点击查海况与潮汐） 🔧工具:开 海况:开 切换 › 🐬 你好！我是观海识物 AI 生态智能体 🐬 既能查 300 种海洋图鉴，也能实时调取天气潮汐、联网查权威资料，并为你生成一键跳转与高德导航卡片（当前：「云端托管 · deepseek-v4.1-flash」）。想问点什么？ 20:16 试试"
+    }
+  },
+  {
+    "name": "spots",
+    "route": "/pkg-checkin/spots/spots",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-checkin/spots/spots",
+      "title": "海岸生态观察点",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "chip-row",
+          "right": 681,
+          "left": 27,
+          "width": 654
+        },
+        {
+          "tag": "uni-view",
+          "cls": "filter-chip",
+          "right": 453,
+          "left": 384,
+          "width": 70
+        },
+        {
+          "tag": "uni-view",
+          "cls": "filter-chip",
+          "right": 529,
+          "left": 460,
+          "width": 70
+        },
+        {
+          "tag": "uni-view",
+          "cls": "filter-chip",
+          "right": 605,
+          "left": 535,
+          "width": 70
+        },
+        {
+          "tag": "uni-view",
+          "cls": "filter-chip",
+          "right": 681,
+          "left": 611,
+          "width": 70
+        },
+        {
+          "tag": "uni-view",
+          "cls": "chip-row",
+          "right": 988,
+          "left": 27,
+          "width": 961
+        },
+        {
+          "tag": "uni-view",
+          "cls": "district-chip",
+          "right": 450,
+          "left": 367,
+          "width": 83
+        },
+        {
+          "tag": "uni-view",
+          "cls": "district-chip",
+          "right": 540,
+          "left": 457,
+          "width": 83
+        }
+      ],
+      "text": "‹ 海岸生态观察点 足迹 福建 / 泉州海岸生态导览 · GPS 地理围栏 探索滨海湿地与潮间带观察点 出发前查潮汐安全提示与实地生态讲解，到达观察点围栏内即可完成 GPS 打卡留念 搜索观察点名称、区域或生态关键词 全部观察点 ⭐ 精选推荐 潮间带滩涂 红树林湿地 海湾礁石 海湾浅海 古港生态 科普展馆 全部区域 📍 泉州洛江 📍 泉州石狮 📍 泉州丰泽 📍 泉州惠安 📍 泉州晋江 📍 厦门湖里 📍 厦门思明 📍 福州"
+    }
+  },
+  {
+    "name": "scene",
+    "route": "/pkg-checkin/scene/scene",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-checkin/scene/scene",
+      "title": "海况定位与生态场景",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "preset-chip",
+          "right": 399,
+          "left": 279,
+          "width": 120
+        },
+        {
+          "tag": "uni-view",
+          "cls": "preset-chip",
+          "right": 526,
+          "left": 405,
+          "width": 120
+        },
+        {
+          "tag": "uni-text",
+          "cls": "",
+          "right": 514,
+          "left": 417,
+          "width": 98
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 514,
+          "left": 417,
+          "width": 98
+        },
+        {
+          "tag": "uni-view",
+          "cls": "preset-chip",
+          "right": 652,
+          "left": 532,
+          "width": 120
+        },
+        {
+          "tag": "uni-text",
+          "cls": "",
+          "right": 641,
+          "left": 543,
+          "width": 98
+        },
+        {
+          "tag": "span",
+          "cls": "",
+          "right": 641,
+          "left": 543,
+          "width": 98
+        },
+        {
+          "tag": "uni-view",
+          "cls": "preset-chip",
+          "right": 767,
+          "left": 658,
+          "width": 108
+        }
+      ],
+      "text": "‹ 海况定位与生态场景 打卡 📍 泉州洛阳桥红树林 精选海岸 坐标 24.9570°N, 118.6740°E 🎯 重新定位 搜沿海城市或观海地标（如：石狮祥芝、平潭、厦门环岛路） 搜点 泉州洛阳桥红树林 石狮六胜塔与石湖港 厦门五缘湾红树林 平潭坛南湾蓝眼泪 宁德霞浦北岐滩涂 漳州东山马銮湾 青岛栈桥海岸 三亚亚龙湾珊瑚礁 -- 实时天气暂降级 未配置和风天气专属域名或 API Key 降级提示 海况数据暂缺 暂未获取到实时天气与"
+    }
+  },
+  {
+    "name": "spot-detail",
+    "route": "/pkg-checkin/detail/detail?id=1",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-checkin/detail/detail?id=1",
+      "title": "观察点详情与打卡",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 泉州洛阳桥红树林滩涂 足迹 红树林湿地 泉州洛江 ⭐ 推荐点位 泉州洛阳桥红树林滩涂 北宋跨海古桥与秋茄红树林同框，退潮可见蛏埕与弹涂鱼。 🕒 开放时段 全天开放（夜间无照明，建议白天退潮时段） 🧭 地理坐标 24.957000, 118.674000 📍 围栏半径 500 米 🏅 累计打卡 1 次 📌 详细位置：福建省泉州市洛江区万安街道洛阳桥南岸滩涂 收藏观察点 👣 我的打卡足迹 ⚠️ 赶海潮汐与安全提示 查洛阳江口"
+    }
+  },
+  {
+    "name": "mine",
+    "route": "/pkg-checkin/mine/mine",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-checkin/mine/mine",
+      "title": "我的海岸打卡足迹",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 我的海岸打卡足迹 去打卡 累计海岸实地打卡 0 次 每次打卡均由服务端按 Haversine 公式实算距离并保存当下围栏快照 探索观察点 › 还没有海岸打卡足迹 前往福建/泉州海岸观察点，完成一次实地 GPS 定位打卡后将在这里留下足迹 去浏览观察点"
+    }
+  },
+  {
+    "name": "login",
+    "route": "/pkg-user/login/login",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/login/login",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-a",
+          "right": 473,
+          "left": 244,
+          "width": 229
+        },
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-b",
+          "right": 104,
+          "left": -94,
+          "width": 198
+        }
+      ],
+      "text": "‹ 观 观海识物 潮间带至深海 · AI 生态图鉴 账号登录 登录后可同步识别记录与收藏 账号 请输入账号（3–20 位字母/数字） 密码 请输入密码 👁 记住密码 忘记密码？ ⚡ 填入演示账号（demo） 我已阅读并同意 《用户服务协议》 与 《隐私政策》 登 录 还没有账号？立即注册 游客先逛逛 → 观海识物 · v3.0.0 🛡️ 欢迎使用观海识物 感谢您信任并使用“观海识物”！为向您提供拍照识物、AI问答、物种收藏与历史同步"
+    }
+  },
+  {
+    "name": "register",
+    "route": "/pkg-user/register/register",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/register/register",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow",
+          "right": 468,
+          "left": 250,
+          "width": 218
+        }
+      ],
+      "text": "‹ 观 创建账号 加入观海识物 · 开启 AI 生态探索 内测邀请码 请输入专属邀请码（如 GHSW-XXXX-XXXX） 🔒 当前为内测阶段，凭组长发放的专属邀请码注册（1 码 1 户） 账号 3–20 位字母、数字或下划线 昵称（可选） 例如：观海探索者 密码 6–20 位，需含字母和数字 👁 确认密码 再次输入密码 👁 我已阅读并同意 《用户服务协议》 与 《隐私政策》 注 册 已有账号？返回登录 观海识物 · v3.0.0"
+    }
+  },
+  {
+    "name": "history",
+    "route": "/pkg-user/history/history",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/history/history",
+      "title": "识别历史与收藏",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "识别历史与收藏 识别历史 我的收藏 未登录 · 仅本机 📭 暂无本机记录，登录后可同步云端历史 去拍照识别 学号："
+    }
+  },
+  {
+    "name": "edit",
+    "route": "/pkg-user/edit/edit",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/login/login?redirect=%252Fpages%252Fprofile%252Fprofile",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-a",
+          "right": 473,
+          "left": 244,
+          "width": 229
+        },
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-b",
+          "right": 104,
+          "left": -94,
+          "width": 198
+        }
+      ],
+      "text": "‹ 观 观海识物 潮间带至深海 · AI 生态图鉴 账号登录 登录后可同步识别记录与收藏 账号 请输入账号（3–20 位字母/数字） 密码 请输入密码 👁 记住密码 忘记密码？ ⚡ 填入演示账号（demo） 我已阅读并同意 《用户服务协议》 与 《隐私政策》 登 录 还没有账号？立即注册 游客先逛逛 → 观海识物 · v3.0.0 🛡️ 欢迎使用观海识物 感谢您信任并使用“观海识物”！为向您提供拍照识物、AI问答、物种收藏与历史同步"
+    }
+  },
+  {
+    "name": "security",
+    "route": "/pkg-user/security/security",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/login/login?redirect=%252Fpages%252Fprofile%252Fprofile",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-a",
+          "right": 473,
+          "left": 244,
+          "width": 229
+        },
+        {
+          "tag": "uni-view",
+          "cls": "bg-glow bg-glow-b",
+          "right": 104,
+          "left": -94,
+          "width": 198
+        }
+      ],
+      "text": "‹ 观 观海识物 潮间带至深海 · AI 生态图鉴 账号登录 登录后可同步识别记录与收藏 账号 请输入账号（3–20 位字母/数字） 密码 请输入密码 👁 记住密码 忘记密码？ ⚡ 填入演示账号（demo） 我已阅读并同意 《用户服务协议》 与 《隐私政策》 登 录 还没有账号？立即注册 游客先逛逛 → 观海识物 · v3.0.0 🛡️ 欢迎使用观海识物 感谢您信任并使用“观海识物”！为向您提供拍照识物、AI问答、物种收藏与历史同步"
+    }
+  },
+  {
+    "name": "about",
+    "route": "/pkg-user/about/about",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/about/about",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 关于我们 观海识物 版本 v3.0.0 从潮间带礁石、滨海飞羽到蔚蓝深海 🌊 应用简介 “观海识物”是一款聚焦海洋生物多样性科普与智能识别的跨端应用。图鉴全面涵盖海鱼鲸豚、潮间带藤壶与寄居蟹、珊瑚海葵、滨海湿地飞鸟及福建沿海特色物种，深度融合多通道 AI 拍照识别、知识库增强问答与自然语音播报，致力于用科技连接人与海洋，助力海洋生态保护与公众自然科普。 📚 数据来源与开源许可 分类学核对 全球生物多样性信息网络（GBIF）精准核"
+    }
+  },
+  {
+    "name": "privacy",
+    "route": "/pkg-user/legal/privacy",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/legal/privacy",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 隐私政策 合规与隐私保护指南 观海识物隐私政策 版本号：v1.0.0 · 最近更新日期：2026年11月 “观海识物”（以下简称“本应用”）高度重视用户的隐私保护与个人信息安全。本隐私政策旨在向您说明我们在您使用拍照识别、AI问答及个人中心等服务时，如何收集、使用、存储及保护您的信息，以及您享有的权利。 一、我们如何收集与使用信息 1. 账号与资料信息：当您注册或登录账号时，我们会收集您的账号名、昵称、个性签名及自选头像用于个人中心"
+    }
+  },
+  {
+    "name": "terms",
+    "route": "/pkg-user/legal/terms",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/legal/terms",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 用户服务协议 服务条款与版权协议 用户服务与知识产权协议 版本号：v1.0.0 · 最近更新日期：2026年11月 欢迎您使用“观海识物”移动应用服务！在使用本应用提供的物种图鉴、拍照识别、智能科普问答等服务前，请您认真阅读本协议，特别是免责条款与版权声明。 一、服务内容与范围 1. 本应用主要面向海洋科普爱好者、学生及公众，提供 150 种常见与福建沿海特色海洋生物的百科资料浏览、智能拍照比对识别以及基于知识库增强的 AI 问答服"
+    }
+  },
+  {
+    "name": "feedback",
+    "route": "/pkg-user/feedback/feedback",
+    "navError": "",
+    "pageErrors": [],
+    "consoleErrors": [],
+    "httpErrors": [],
+    "failedRequests": [],
+    "info": {
+      "url": "http://127.0.0.1:3000/pkg-user/feedback/feedback",
+      "title": "观海识物",
+      "bodyScrollWidth": 390,
+      "bodyScrollHeight": 844,
+      "overflowX": false,
+      "brokenImages": 0,
+      "visibleOverflow": [],
+      "text": "‹ 意见反馈 反馈类型 功能建议 物种资料纠错 故障反馈 其他 反馈内容 0 / 500 请详细描述您遇到的问题或宝贵建议（不少于 5 个字）… 联系方式（选填） 微信号 / 手机号 / 邮箱，便于我们向您反馈处理进展 提交反馈 💡 感谢您对观海识物应用的支持！我们将认真查阅每一条建议，持续完善物种数据库与算法模型。"
+    }
+  }
+]

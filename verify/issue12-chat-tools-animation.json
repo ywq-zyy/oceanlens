@@ -1,0 +1,17 @@
+{
+  "errors": [],
+  "result": {
+    "starts": [
+      {
+        "animationName": "ocean-rise",
+        "className": "tools-card"
+      }
+    ],
+    "computed": {
+      "animationName": "ocean-rise",
+      "animationDuration": "0.3s",
+      "animationTimingFunction": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "animationFillMode": "backwards"
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "initial": {
+    "feedLength": 12,
+    "feedGeneration": 1,
+    "batchIdx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "revealDelays": [
+      0,
+      32,
+      60,
+      92,
+      120,
+      152,
+      180,
+      212,
+      240,
+      272,
+      240,
+      272
+    ],
+    "activeChannel": "all",
+    "channelInk": {
+      "center": 65.84,
+      "left": 57.01,
+      "right": 74.68,
+      "width": 17.67
+    },
+    "activeChip": {
+      "center": 65.84,
+      "left": 12.47,
+      "right": 119.22,
+      "width": 106.75
+    },
+    "channelInkTransform": "matrix(1, 0, 0, 1, 44.5391, 0)",
+    "firstCards": [
+      "0ms",
+      "60ms",
+      "120ms",
+      "180ms"
+    ],
+    "firstScreenDelays": [
+      "geo-capsule:0ms",
+      "hero-banner:60ms",
+      "geo-rec-card:120ms",
+      "geo-rec-card:155ms",
+      "geo-rec-card:190ms",
+      "geo-rec-card:225ms",
+      "geo-rec-card:260ms",
+      "geo-rec-card:295ms",
+      "geo-rec-card:330ms",
+      "geo-rec-card:365ms",
+      "biome-entry:120ms",
+      "biome-entry:155ms",
+      "biome-entry:190ms",
+      "biome-entry:225ms",
+      "biome-entry:260ms",
+      "daily-card:180ms"
+    ],
+    "audio": {
+      "contexts": 0,
+      "oscillators": 0
+    }
+  },
+  "loadMore": {
+    "beforeLength": 12,
+    "feedLength": 24,
+    "feedGeneration": 1,
+    "tailBatchIdx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "oldBatchIdx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "channelSwitch": {
+    "activeChannel": "video",
+    "feedLength": 12,
+    "feedGeneration": 2,
+    "batchIdx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "delays": [
+      0,
+      32,
+      60,
+      92,
+      120,
+      152,
+      180,
+      212,
+      240,
+      272,
+      240,
+      272
+    ],
+    "feedDelaysInDom": [
+      "0ms",
+      "60ms",
+      "120ms",
+      "180ms",
+      "240ms",
+      "240ms"
+    ],
+    "ink": {
+      "center": 169.42,
+      "left": 160.59,
+      "width": 17.67
+    },
+    "activeChip": {
+      "center": 169.42,
+      "left": 116.05,
+      "width": 106.75
+    },
+    "transformBefore": "matrix(1, 0, 0, 1, 44.5391, 0)",
+    "transformAfter": "matrix(1, 0, 0, 1, 148.117, 0)",
+    "audioBefore": {
+      "contexts": 0,
+      "oscillators": 0
+    },
+    "audioAfter": {
+      "contexts": 1,
+      "oscillators": 2
+    }
+  },
+  "themeBefore": {
+    "texture": "caustics",
+    "audio": {
+      "contexts": 1,
+      "oscillators": 2
+    }
+  },
+  "themeSwitch": {
+    "texture": "pearl",
+    "audioBefore": {
+      "contexts": 1,
+      "oscillators": 2
+    },
+    "audioAfter": {
+      "contexts": 1,
+      "oscillators": 4
+    },
+    "feedTransition": "transform, background-color, border-color, color, box-shadow",
+    "feedTransitionDuration": "0.11s, 0.26s, 0.26s, 0.26s, 0.26s"
+  },
+  "soundOff": {
+    "soundEnabled": false,
+    "oscillators": 0
+  },
+  "soundOffAfterClick": {
+    "oscillators": 0,
+    "activeChannel": "biome"
+  },
+  "reducedMotion": {
+    "cardAnimationName": "none",
+    "inkTransitionDuration": "0s",
+    "pressTransform": "none"
+  },
+  "skeleton": {
+    "seen": true,
+    "backgroundImage": "linear-gradient(100deg, rgba(255, 255, 255, 0) 25%, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0) 75%)",
+    "animationName": "skeleton-shimmer-af495bb0, skeleton-breathe-af495bb0",
+    "errors": []
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "httpErrors": []
+}
