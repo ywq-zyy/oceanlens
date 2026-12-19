@@ -5,7 +5,7 @@
 - 根目录构建：
 pm run build:h5 EXIT=0；
 pm run build:app EXIT=0（PowerShell 7.7.1）
-- H5 全站复测：23 个页面/路由，pageErrors=0、consoleErrors=0、httpErrors=0、overflowX=false、brokenImg=0
+- H5 入口巡检：覆盖 23 个路由入口（其中 `edit`、`security` 入口实际落到登录页，不按 23 个独立业务页统计）；全部入口 pageErrors=0、consoleErrors=0、httpErrors=0、overflowX=false、brokenImg=0
 - 观察点接口：GET /api/spots/1 返回 HTTP 200（泉州洛阳桥红树林滩涂，旧问题已由主控修复）
 - 静态资源：pps/client/static/ 1.958 MiB（<2.0 MiB）
 - Android 真机：待人工配合（当前环境无 Android 真机/adb 与可确认的 DCloud 云打包登录态）；PR 保持 Draft
