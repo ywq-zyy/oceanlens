@@ -1,0 +1,29 @@
+{
+  "waiting": {
+    "pending": true,
+    "waitClassCount": 12,
+    "feedCards": 12,
+    "firstCardPlayState": "paused",
+    "firstCardAnimationName": "ocean-rise",
+    "firstCardOpacity": "0",
+    "bodyScrollTop": 0,
+    "waterfallTop": 1028
+  },
+  "released": {
+    "pending": false,
+    "waitClassCount": 0,
+    "firstCardPlayState": "running",
+    "firstCardAnimationName": "ocean-rise",
+    "firstCardAnimationDelay": "0ms",
+    "bodyScrollTop": 1341,
+    "waterfallTop": -313
+  },
+  "releaseElapsedMs": 52,
+  "finished": {
+    "waitClassCount": 0,
+    "firstCardOpacity": "1",
+    "cards": 12
+  },
+  "pageErrors": [],
+  "consoleErrors": []
+}

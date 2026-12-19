@@ -5,6 +5,10 @@
       {
         "animationName": "ocean-rise",
         "className": "tools-card"
+      },
+      {
+        "animationName": "ocean-rise",
+        "className": "tools-card"
       }
     ],
     "computed": {

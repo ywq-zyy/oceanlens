@@ -1,0 +1,19 @@
+{
+    "generatedAt":  "2026-12-20T01:01:18.1053028+08:00",
+    "codeCommit":  "d857feebbe43cbd8fd41b8f171950dfdc4ac8b25",
+    "branch":  "feat/mobile-ui-wp26",
+    "buildH5Exit":  0,
+    "buildAppExit":  0,
+    "staticBytes":  2052996,
+    "staticMiB":  1.958,
+    "h5WavCount":  0,
+    "appPlusWavCount":  3,
+    "appPlusWavBytes":  14532,
+    "appPlusWavFiles":  [
+                            "drop.def1b5bc.wav:4844",
+                            "ripple.04fa3514.wav:4524",
+                            "sonar.1f1fa0a4.wav:5164"
+                        ],
+    "h5AuditEntries":  23,
+    "h5AuditFailed":  0
+}

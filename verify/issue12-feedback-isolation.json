@@ -1,0 +1,82 @@
+{
+  "channelSwitch": {
+    "before": {
+      "active": "🔥综合推荐",
+      "feedCards": 12,
+      "audioConstructs": 0
+    },
+    "after": {
+      "active": "🎬生态影像",
+      "activeName": "生态影像",
+      "feedCards": 12,
+      "audioConstructs": 1
+    },
+    "switched": true,
+    "audioAttempted": true,
+    "pageErrorsDelta": 0
+  },
+  "login": {
+    "url": "http://127.0.0.1:3000/pages/profile/profile",
+    "loggedIn": true
+  },
+  "identify": {
+    "key": "recognize_history:u_seed_demo",
+    "before": {
+      "history": 0,
+      "audio": {
+        "constructs": 0
+      },
+      "vibrates": 0
+    },
+    "after": {
+      "history": 1,
+      "audio": {
+        "constructs": 1
+      },
+      "vibrates": 1,
+      "errorMessage": "",
+      "resultName": "大弹涂鱼",
+      "resultShown": true
+    },
+    "historySaved": true,
+    "audioAttempted": true,
+    "hapticDelta": 1,
+    "pageErrorsDelta": 0
+  },
+  "hapticSwitch": {
+    "hapticOff": {
+      "audioDelta": 1,
+      "vibrateDelta": 0,
+      "errorMessage": "音效异常但触感关闭测试"
+    },
+    "soundOff": {
+      "audioDelta": 0,
+      "vibrateDelta": 1,
+      "errorMessage": "音效关闭但触感开启测试"
+    },
+    "restored": {
+      "soundEnabled": true,
+      "hapticEnabled": true
+    }
+  },
+  "checkinSuccess": {
+    "before": {
+      "audioConstructs": 0,
+      "vibrates": 0
+    },
+    "after": {
+      "audioConstructs": 1,
+      "vibrates": 1,
+      "receiptTitle": "模拟坐标打卡校验通过",
+      "receiptClasses": "receipt-box is-success",
+      "errorReceiptCount": 0
+    },
+    "successReceipt": true,
+    "audioAttempted": true,
+    "vibrateDelta": 1,
+    "pageErrorsDelta": 0
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "httpErrors": []
+}

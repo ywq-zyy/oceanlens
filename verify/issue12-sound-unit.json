@@ -1,0 +1,37 @@
+{
+  "ctorThrow": {
+    "threw": false,
+    "ctorCalls": 2,
+    "vibrates": 1
+  },
+  "gainThrow": {
+    "threw": false,
+    "vibrates": 1
+  },
+  "connectThrow": {
+    "threw": false,
+    "vibrates": 1,
+    "disconnects": 1
+  },
+  "resumeReject": {
+    "vibrates": 0
+  },
+  "closeReject": {
+    "threw": false,
+    "closeCalls": 1
+  },
+  "switches": {
+    "hapticOff": {
+      "soundConstructAttempts": 1,
+      "vibrates": 0
+    },
+    "soundOff": {
+      "soundConstructAttempts": 0,
+      "vibrates": 1
+    }
+  },
+  "closeSyncThrow": {
+    "threw": false
+  },
+  "unhandledRejections": []
+}
